@@ -115,6 +115,14 @@ htmlcov/
 .hypothesis/
 .pytest_cache/
 
+venv/
+__pycache__/
+*.pyc
+db.sqlite3
+.env
+/staticfiles/
+
+
 # Jupyter Notebook
 .ipynb_checkpoints
 
